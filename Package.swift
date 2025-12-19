@@ -4,6 +4,6 @@ import PackageDescription
 let package = Package(
     name: "Library",
     dependencies: [
-        .package(id: "RevenueCat.purchases-ios-spm", exact: "5.49.2"),
+        .package(id: "RevenueCat.purchases-ios-spm", exact: "5.50.1"),
     ]
 )
